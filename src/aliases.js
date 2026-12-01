@@ -1,6 +1,18 @@
 /*jshint unused:false */
-import { lin, stats, zeroes } from '@sgratzl/science';
+import { mean, dot, norm, normalize, transpose } from 'science';
 
-export { zeroes };
-export const { dot, length, normalize, transpose } = lin;
-export const { mean } = stats;
+export function zeroes(n) {
+    var i = -1,
+        a = [];
+    if (arguments.length === 1) while (++i < n) {
+	a[i] = 0;
+    } else while (++i < n) {
+	a[i] = zeroes.apply(this, Array.prototype.slice.call(arguments, 1));
+    }
+    return a;
+}
+
+
+const length = norm;
+
+export { mean, dot, length, normalize, transpose };

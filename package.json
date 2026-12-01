@@ -45,7 +45,7 @@
       "reorder.d.ts"
    ],
    "dependencies": {
-      "@sgratzl/science": "^2.0.0"
+      "science": "^2.0.0"
    },
    "devDependencies": {
       "@rollup/plugin-commonjs": "^19.0.0",
@@ -58,7 +58,7 @@
       "parse-path": ">=5.0.0",
       "prettier": "^2.3.0",
       "release-it": "^21.0.1",
-      "rollup": "^2.47.0",
+      "rollup": "^2.80.0",
       "rollup-plugin-livereload": "^2.0.0",
       "rollup-plugin-local-resolve": "^1.0.7",
       "rollup-plugin-serve": "^1.1.0",

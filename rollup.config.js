@@ -21,7 +21,7 @@ export default [
   },
   {
     input: "src/index.js",
-    external: ["@sgratzl/science"],
+    external: ["science"],
     output: {
       file: pkg.main,
       format: "cjs"
@@ -32,7 +32,7 @@ export default [
   },
   {
     input: "src/index.js",
-    external: ["@sgratzl/science"],
+    external: ["science"],
     output: {
       file: pkg.module,
       format: "es"
